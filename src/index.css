@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-depth-bg: #0a0b10;
+  --color-panel-bg: #15171e;
+  --color-panel-border: #2d313d;
+  --color-border-dark: #1c1e26;
+  --color-border-pane: #2d313d;
+  --color-border-light: #3a3f4d;
+}
+
+body {
+  background-color: #0a0b10;
+}
+
+/* Custom glow animations and glow effects to mimic high fidelity optic visual link output */
+@keyframes pulseGlow {
+  0%, 100% {
+    text-shadow: 0 0 4px rgba(59, 130, 246, 0.4);
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.15);
+  }
+  50% {
+    text-shadow: 0 0 12px rgba(59, 130, 246, 0.85);
+    box-shadow: 0 0 18px rgba(59, 130, 246, 0.35);
+  }
+}
+
+.shadow-glow-blue {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.25);
+}
+
+.shadow-glow-emerald {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
+}

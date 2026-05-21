@@ -1,0 +1,6 @@
+{
+  "name": "AetherLink",
+  "description": "An offline, zero-network, secure peer-to-peer optical data transmission system communicating via screen light and webcam camera capture.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
