@@ -156,4 +156,4 @@ When **AES Payloads Seal** is toggled on inside the control dashboard:
 ---
 
 ## 📜 License
-AetherLink is licensed under the [MIT License](LICENSE). Contributions, forks, and atmospheric forks are welcome and encouraged!
+AetherLink V2.4.1 — Optical P2P Protocol Engine is licensed under the [MIT License](LICENSE). Contributions, forks, and atmospheric forks are welcome and encouraged!
